@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#374151"/></linearGradient></defs>
+<rect width="1200" height="700" fill="url(#g)"/>
+<circle cx="1030" cy="110" r="170" fill="#ffffff" opacity=".05"/><circle cx="1080" cy="620" r="240" fill="#ffffff" opacity=".04"/>
+<rect x="70" y="70" width="1060" height="560" rx="42" fill="none" stroke="#ffffff" stroke-opacity=".12" stroke-width="2"/>
+<text x="100" y="250" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700">CloudBite</text>
+<text x="100" y="330" fill="#d1d5db" font-family="Arial, Helvetica, sans-serif" font-size="34">Cloud Kitchen E-Commerce</text>
+<text x="100" y="430" fill="#9ca3af" font-family="Arial, Helvetica, sans-serif" font-size="25">Java  •  Spring Boot  •  React  •  MySQL</text>
+<text x="100" y="560" fill="#fff" opacity=".55" font-family="monospace" font-size="22">HANUMANTHA RAO VADDI  /  2026</text>
+</svg>
